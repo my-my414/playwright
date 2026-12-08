@@ -41,7 +41,7 @@ test('Xpath in playwright',async({page})=>
 
 })
 
-test.only('Assignment:Enter two values to get the total',async({page})=>{
+test('Assignment:Enter two values to get the total',async({page})=>{
     await page.goto('https://selenium.qabible.in/simple-form-demo.php') //Input Form URL page 
     const entervalueA = page.locator('//input[@id="value-a"]')
     await entervalueA.fill("5")

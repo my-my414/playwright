@@ -9,6 +9,6 @@ test('To Launch The Browser Using Playwright',async({browser})=>{ //to create a 
 
 //New way to write a code 
 
-test.only('Browser Launch using Latest Version',async({page})=>{
+test('Browser Launch using Latest Version',async({page})=>{
    await page.goto("https://selenium.qabible.in/")
 })
